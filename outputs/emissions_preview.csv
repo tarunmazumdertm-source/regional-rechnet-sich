@@ -1,0 +1,7 @@
+scenario_id,supplier_name,supplier_type,distance_km,annual_emissions_tonnes,environmental_cost_eur
+S01,International Timber Supplier,International,700,7.07,2474.5
+S01,Regional Sawmill,Regional,80,0.808,282.8
+S02,International Wood Trading,International,600,6.06,2121.0
+S02,Regional Wood Supplier,Regional,50,0.505,176.75
+S03,International Forest Products,International,700,7.07,2474.5
+S03,Local Timber Works,Regional,60,0.606,212.1

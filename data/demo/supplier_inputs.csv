@@ -1,0 +1,7 @@
+scenario_id,scenario_name,company_city,material,annual_demand_tonnes,supplier_id,supplier_name,supplier_type,supplier_country,unit_price_eur_per_tonne,annual_freight_cost_eur,lead_time_days,average_stock_days,annual_holding_rate,transport_mode,road_distance_km,data_status
+S01,Regional Wins,Furtwangen Germany,Wood,100,INT01,International Timber Supplier,International,Belgium,400,3000,35,55,0.15,heavy_truck,700,SYNTHETIC
+S01,Regional Wins,Furtwangen Germany,Wood,100,REG01,Regional Sawmill,Regional,Germany,420,400,5,15,0.15,heavy_truck,80,SYNTHETIC
+S02,International Wins,Furtwangen Germany,Wood,100,INT02,International Wood Trading,International,Netherlands,350,2400,30,45,0.15,heavy_truck,600,SYNTHETIC
+S02,International Wins,Furtwangen Germany,Wood,100,REG02,Regional Wood Supplier,Regional,Germany,430,500,5,10,0.15,heavy_truck,50,SYNTHETIC
+S03,Business Trade Off,Furtwangen Germany,Wood,100,INT03,International Forest Products,International,Austria,380,2200,30,40,0.15,heavy_truck,700,SYNTHETIC
+S03,Business Trade Off,Furtwangen Germany,Wood,100,REG03,Local Timber Works,Regional,Germany,425,700,7,12,0.15,heavy_truck,60,SYNTHETIC

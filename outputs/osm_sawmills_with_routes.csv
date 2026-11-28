@@ -1,0 +1,16 @@
+osm_type,osm_id,supplier_name,operator,address,phone,website,latitude,longitude,straight_line_distance_km,osm_tag,osm_url,road_distance_km,driving_duration_minutes,routing_profile,route_status
+way,310737015,Sägewerk Kienzler,,Triberger Straße 7,,,48.134456,8.2166049,9.31,craft=sawmill,https://www.openstreetmap.org/way/310737015,14.63,27.8,driving-hgv,ROUTE_FOUND
+way,34083659,Sägewerk Stefan Willmann,,,,,48.0058954,8.2612259,6.44,craft=sawmill,https://www.openstreetmap.org/way/34083659,15.45,26.1,driving-hgv,ROUTE_FOUND
+way,972045674,Zipfel GmbH Sägewerk und Holzhandlung,,Felsten 1 79871 Eisenbach,,,47.9766371,8.2850524,10.1,craft=sawmill,https://www.openstreetmap.org/way/972045674,18.79,32.4,driving-hgv,ROUTE_FOUND
+way,147545616,Sägewerk Burgbacher,,,,,48.1300509,8.3736347,15.18,craft=sawmill,https://www.openstreetmap.org/way/147545616,19.79,32.9,driving-hgv,ROUTE_FOUND
+way,24911762,Rombach Holzwerk,,,,https://www.rombach-saege.de,48.1765618,8.1863188,14.05,craft=sawmill,https://www.openstreetmap.org/way/24911762,20.06,39.8,driving-hgv,ROUTE_FOUND
+way,1093009651,Finkbeiner KG,,,,https://finkbeinerkg.de,48.1621575,8.2379749,12.57,craft=sawmill,https://www.openstreetmap.org/way/1093009651,21.0,37.1,driving-hgv,ROUTE_FOUND
+way,37592848,Dold Holzwerke,DOLD Holzwerke GmbH,Talstraße 9 79256 Buchenbach,,https://dold-holzwerke.com/,47.9700371,8.0298383,15.96,craft=sawmill,https://www.openstreetmap.org/way/37592848,26.51,43.3,driving-hgv,ROUTE_FOUND
+way,89675616,Sägehalle,,Triberger Straße 49 Elzach,,,48.1879103,8.1595094,15.63,craft=sawmill,https://www.openstreetmap.org/way/89675616,27.55,43.9,driving-hgv,ROUTE_FOUND
+node,3869658916,Robert Ketterer Sägewerk und Holzhandlung,,,+49 7660 897,http://www.saegewerk-ketterer.de/,48.0271504,8.0265157,13.68,craft=sawmill,https://www.openstreetmap.org/node/3869658916,27.59,43.6,driving-hgv,ROUTE_FOUND
+node,3937798336,Franz Schuler Sägewerk,,,+49 7660 215,,48.0367246,8.0322154,13.09,craft=sawmill,https://www.openstreetmap.org/node/3937798336,28.71,45.2,driving-hgv,ROUTE_FOUND
+way,255808874,Mobilsäge,,,,,48.1908842,8.397797,21.04,craft=sawmill,https://www.openstreetmap.org/way/255808874,29.73,49.2,driving-hgv,ROUTE_FOUND
+way,41772215,"Zimmerei, Sägewerk, Holzbau GmbH Daniel Birkenmeier",,Scherlenzendobel 1a Stegen,,,48.0051438,7.9925167,16.74,craft=sawmill,https://www.openstreetmap.org/way/41772215,30.78,49.2,driving-hgv,ROUTE_FOUND
+node,5643657296,Sägewerk Xaver Ihringer Söhne KG,,,,https://www.saegewerk-ihringer.de/,48.0830532,7.9330042,20.67,craft=sawmill,https://www.openstreetmap.org/node/5643657296,33.01,50.4,driving-hgv,ROUTE_FOUND
+way,117463385,Jägerhofsäge,,Ibentalstraße 23 Buchenbach,,,47.9855751,8.0065561,16.59,craft=sawmill,https://www.openstreetmap.org/way/117463385,33.46,57.5,driving-hgv,ROUTE_FOUND
+way,464270970,Zastler Säge,,Talstraße 53 Oberried,,http://www.stegen-dreisamtal.de/Zastler-Saege.html,47.9120986,7.9991286,21.86,craft=sawmill,https://www.openstreetmap.org/way/464270970,42.71,72.0,driving-hgv,ROUTE_FOUND

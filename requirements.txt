@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+plotly
+requests
+openrouteservice>=2.4.0
+python-dotenv
+pydeck
+pytest

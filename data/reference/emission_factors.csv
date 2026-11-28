@@ -1,0 +1,5 @@
+transport_mode,emission_factor_g_per_tkm,unit,source_status
+heavy_truck,101,g_CO2e_per_tonne_km,DEMO_ASSUMPTION
+truck_average,118,g_CO2e_per_tonne_km,DEMO_ASSUMPTION
+rail,14,g_CO2e_per_tonne_km,DEMO_ASSUMPTION
+inland_waterway,32,g_CO2e_per_tonne_km,DEMO_ASSUMPTION
